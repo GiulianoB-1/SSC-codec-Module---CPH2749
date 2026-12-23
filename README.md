@@ -29,7 +29,7 @@ Use the module's Action button to change quality:
 
 ## Source and credits
 
-Developed by Giuliano with ChatGPT and Claude, based on [CodecInjector](https://github.com/wxxsfxyzm/CodecInjector) and [samsung-ssc-encoder](https://github.com/WillyBilly06/samsung-ssc-encoder). Zygisk API header by topjohnwu.
+Based On: [CodecInjector](https://github.com/wxxsfxyzm/CodecInjector) and [samsung-ssc-encoder](https://github.com/WillyBilly06/samsung-ssc-encoder). Zygisk API header by topjohnwu.
 
 The supplied module declares GPL-3.0-or-later licensing, with third-party components under their respective licenses. Full source and notices are included in the supplied ZIP; repository upload is pending.
 
