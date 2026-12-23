@@ -1,6 +1,0 @@
-id=ssc_oneplus15
-name=Samsung SSC for OnePlus 15
-version=0.3
-versionCode=3
-author=Giuliano, with ChatGPT and Claude; based on work by WillyBilly06 and wxxsfxyzm
-description=Adds the Samsung Seamless Codec for Galaxy Buds. Only for CPH2749_16.0.3.503(EX01). Tap Action to change quality. Needs Zygisk.
