@@ -79,7 +79,7 @@ Run `source/build.sh` on Linux with clang, lld, llvm, git and a JDK.
 - [CodecInjector](https://github.com/wxxsfxyzm/CodecInjector) by wxxsfxyzm (GPL-3.0)
 - [samsung-ssc-encoder](https://github.com/WillyBilly06/samsung-ssc-encoder) by WillyBilly06 (BSD-3-Clause)
 - Zygisk API header by topjohnwu (0BSD)
-- Developed with help from ChatGPT and Claude
+
 
 Licensed under GPL-3.0-or-later. See [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md).
 
