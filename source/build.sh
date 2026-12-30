@@ -19,6 +19,8 @@ mkdir -p obj inc stub; cp -u $Z/zygisk.hpp $J/jni.h $J/linux/jni_md.h inc/; mkdi
 [ -f inc/android/log.h ] || printf '#pragma once\n#ifdef __cplusplus\nextern "C"\n#endif\nint __android_log_print(int, const char*, const char*, ...) __attribute__((format(printf,3,4)));\n#define ANDROID_LOG_INFO 4\n' > inc/android/log.h
 rm -f obj/*.o
 for c in $E/src/*.c; do clang $T $F $I -std=c11 -c $c -o obj/$(basename $c .c).o; done
+for c in xz/*.c; do clang $T $F $I -Ixz -DXZ_DEC_DYNALLOC -std=gnu11 -c $c -o obj/$(basename $c .c).o; done
+clang++ $T $F $I "$@" -std=c++20 -fno-exceptions -fno-rtti -fno-threadsafe-statics -nostdinc++ -c finder.cpp -o obj/finder.o
 clang++ $T $F $I -Iinc "$@" -std=c++20 -fno-exceptions -fno-rtti -fno-threadsafe-statics -nostdinc++ -c ssc_module.cpp -o obj/module.o
 llvm-nm -u obj/*.o 2>/dev/null | awk '$1=="U"{print $2}' | sort -u > und; llvm-nm --defined-only obj/*.o | awk 'NF==3{print $3}' | sort -u > def; comm -23 und def > imports
 gen(){ clang $T -nostdlib -shared -fPIC -Wl,-soname,$1.so -x c - -o stub/$1.so; }
